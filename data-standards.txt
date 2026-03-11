@@ -1,0 +1,3 @@
+# Biomedical Data Standards
+Standards are crucial for interoperability between healthcare systems.
+Key standards include HL7 (Health Level Seven) and FHIR (Fast Healthcare Interoperability Resources).
