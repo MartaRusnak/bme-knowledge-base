@@ -1,3 +1,7 @@
 # Telemedicine
 Telemedicine refers to the remote delivery of healthcare services.
 It utilizes telecommunications technology for diagnosis, consultation, and treatment.
+
+## Key Bemefits
+- Increased accessibility for rural patients
+- Reduced healthcare costs
